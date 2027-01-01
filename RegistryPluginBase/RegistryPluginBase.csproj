@@ -18,7 +18,8 @@
     <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.15" />
+    <PackageReference Include="Serilog" Version="4.4.2" />
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.16" />
     <PackageReference Include="ExtensionBlocks" Version="2026.10.9" />
     <PackageReference Include="GuidMapping" Version="2026.10.2" />
     <PackageReference Include="Registry" Version="2026.10.1" />
